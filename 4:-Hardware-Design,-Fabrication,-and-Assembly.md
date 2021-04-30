@@ -1,4 +1,4 @@
-[Hardware related items here including design and analysis]
+**[Hardware related items here including design and analysis]**
 
 Extrusions	        V-Slot 20x20 Linear Rail	https://openbuildspartstore.com/v-slot-20x20-linear-rail/
 
