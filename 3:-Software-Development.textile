@@ -1,7 +1,8 @@
 *Table of Content*
 3.1 Preparation of the Software and Hardware Tools
 3.2 Interface and Development 
- 3.2.1 Local Software Integration
- 3.2.2 Testing and Documentation
+* 3.2.1 Local Software Integration
+* 3.2.2 Testing and Documentation
+
 3.3 Local System Development
- 3.3.1 Preparation of Local Software and Hardware Tools
+* 3.3.1 Preparation of Local Software and Hardware Tools
