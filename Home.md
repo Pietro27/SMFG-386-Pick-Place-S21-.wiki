@@ -1,1 +1,3 @@
-Welcome to the SMFG-386-Pick-Place-S21- wiki!
+California State University, Chico SMFG 386 - Manufacturing Automation Systems
+
+The goal of this team is to design and create a Pick and Place machine to place components on a board.
