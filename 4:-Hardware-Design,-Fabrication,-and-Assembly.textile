@@ -1,5 +1,6 @@
 **[Hardware related items here including design and analysis]**
 
+**Bill of Materials**
 Extrusions	       "V-Slot 20x20 Linear Rail":https://openbuildspartstore.com/v-slot-20x20-linear-rail/https://openbuildspartstore.com/v-slot-20x20-linear-rail/
 
 Plates and Brackets	"Genesis v1.2-v1.4 Gantry Wheel Plate":https://farm.bot/collections/plates-and-brackets/products/genesis-v12-v14-gantry-wheel-plate
