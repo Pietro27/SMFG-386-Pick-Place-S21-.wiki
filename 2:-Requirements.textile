@@ -10,7 +10,6 @@
     * Location that will hold the board and desired components
 
 *2.2 System Test Plan*
-
   2.2.1 Scenario Definition
 
   2.2.2 Integration Test Plan
