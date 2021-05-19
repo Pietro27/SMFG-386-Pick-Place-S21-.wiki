@@ -5,10 +5,11 @@
 1.4 The completion of the Project Setup
 
 **1.1 Executive Summary**
-...
+As the world continues to advance technologically and almost everything containing computer components, the manufacturing of PCBs and their components needs to continue and evolve to keep up with the demand.
+This project aims to design a robotic system to place components on a board. In addition to designing the system, the electronic construction and coding of the robot will be developed.
 
 **1.2 PM@ RD Project Preparation**
-...
+The project manager will organize the team to ensure that requirements and deadlines are met. He will ensure that their in constant and clear communication between team members as to avoid any errors or delays.
 
 **1.3 Project Documentation and Preparation of Infrastructure**
 ...
