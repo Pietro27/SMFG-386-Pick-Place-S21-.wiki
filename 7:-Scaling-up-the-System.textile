@@ -1,3 +1,0 @@
-[How this can be part of a larger system and what are the requirements]
-
-Because of the gantry style robot used in this system, it can be scaled up to any size to meet any weight or size requirement. For the purpose of placing components on boards, the system could be updated to a Delta robot to increase the speed of operation.
