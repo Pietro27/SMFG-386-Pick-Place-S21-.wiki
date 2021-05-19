@@ -13,6 +13,6 @@
 *2.2 System Test Plan*
 
   2.2.1 Scenario Definition
-    * ...
+    * The scenario for this project would consist of a circuit board being placed on one base and the components on a different base. The robot would then come down, pick up the component, move up and over the board, come down, and gently place the component onto the board to then later be soldered.
   2.2.2 Integration Test Plan
     * ...
