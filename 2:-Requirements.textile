@@ -1,4 +1,5 @@
 *Table of Content*
+
 *2.1 System Specific Requirements*
 
   2.1.1 Identify and engineer the HW and SW requirements
@@ -10,6 +11,8 @@
     * Location that will hold the board and desired components
 
 *2.2 System Test Plan*
-  2.2.1 Scenario Definition
 
+  2.2.1 Scenario Definition
+    * ...
   2.2.2 Integration Test Plan
+    * ...
