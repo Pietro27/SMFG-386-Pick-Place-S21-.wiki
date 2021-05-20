@@ -24,4 +24,3 @@ Drivetrain	        "24v Solenoid Valve":https://farm.bot/collections/tubing/prod
 Electronics and Wiring	"Digital Stepper Driver 1.0-4.2A 20-50VDC for Nema 17, 23, 24 Stepper Motor":https://www.omc-stepperonline.com/digital-stepper-driver-10-42a-20-50vdc-for-nema-17-23-24-stepper-motor-dm542t.html
 
 Tubing	                "Tubing":https://farm.bot/collections/tubing/products/tubing
-
